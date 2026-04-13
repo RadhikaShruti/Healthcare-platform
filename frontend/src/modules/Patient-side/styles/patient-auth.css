@@ -1,0 +1,153 @@
+/* src/Actors/patient/styles/patient-auth.css */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Sora:wght@700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+.patient-auth-page {
+  min-height: 100vh;
+  background: var(--blue-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  font-family: var(--font-b);
+}
+
+.patient-auth-wrap {
+  display: flex;
+  width: 100%;
+  max-width: 820px;
+  min-height: 560px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1.5px solid var(--border);
+}
+
+/* ── Left panel ── */
+.pa-left {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--blue);
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pa-logo { display: flex; align-items: center; gap: 9px; margin-bottom: 40px; cursor: pointer; }
+.pa-logo-box { width: 32px; height: 32px; background: rgba(255,255,255,0.2); border-radius: 9px; display: flex; align-items: center; justify-content: center; }
+.pa-logo-name { font-family: var(--font-h); font-size: 17px; font-weight: 700; color: #fff; }
+
+.pa-title { font-family: var(--font-h); font-size: 22px; font-weight: 800; color: #fff; line-height: 1.3; margin-bottom: 12px; }
+.pa-sub   { font-size: 13px; color: rgba(255,255,255,0.7); line-height: 1.6; margin-bottom: 36px; }
+
+.pa-perks       { display: flex; flex-direction: column; gap: 16px; margin-top: auto; }
+.pa-perk        { display: flex; align-items: flex-start; gap: 10px; }
+.pa-perk-icon   { width: 28px; height: 28px; background: rgba(255,255,255,0.15); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+.pa-perk-icon svg { width: 14px; height: 14px; }
+.pa-perk-body   { font-size: 13px; color: rgba(255,255,255,0.8); line-height: 1.5; }
+.pa-perk-title  { font-weight: 600; color: #fff; display: block; margin-bottom: 2px; font-size: 13.5px; }
+
+/* ── Right form panel ── */
+.pa-right {
+  flex: 1;
+  background: #fff;
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.pa-eyebrow {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: var(--blue-light); color: var(--blue-dark);
+  font-size: 11.5px; font-weight: 600;
+  padding: 4px 12px; border-radius: 20px;
+  margin-bottom: 16px;
+  border: 1px solid var(--blue-mid);
+  width: fit-content;
+}
+.pa-eyebrow-dot { width: 5px; height: 5px; background: var(--blue); border-radius: 50%; }
+
+.pa-form-title { font-family: var(--font-h); font-size: 24px; font-weight: 800; color: var(--text); margin-bottom: 6px; letter-spacing: -0.01em; }
+.pa-form-sub   { font-size: 13.5px; color: var(--mid); margin-bottom: 28px; }
+
+/* ── Fields ── */
+.pa-field       { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+.pa-field label { font-size: 12.5px; font-weight: 600; color: var(--mid); letter-spacing: 0.02em; }
+
+.pa-input-wrap  { position: relative; display: flex; align-items: center; }
+.pa-input-icon  { position: absolute; left: 13px; pointer-events: none; display: flex; }
+.pa-input-icon svg { width: 16px; height: 16px; stroke: var(--muted); fill: none; stroke-width: 2; stroke-linecap: round; }
+
+.pa-field input {
+  font-family: var(--font-b);
+  font-size: 14px; color: var(--text);
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: var(--rs);
+  padding: 10px 14px 10px 40px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+.pa-field input:focus        { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(0,171,228,0.1); }
+.pa-field input.input-error  { border-color: var(--danger); }
+
+.pa-eye-btn { position: absolute; right: 12px; background: none; border: none; cursor: pointer; padding: 0; display: flex; align-items: center; }
+.pa-eye-btn svg { width: 16px; height: 16px; stroke: var(--muted); fill: none; stroke-width: 2; stroke-linecap: round; }
+
+.pa-field-error { font-size: 11.5px; color: var(--danger); }
+.pa-field-hint  { font-size: 11.5px; color: var(--muted); }
+
+/* ── Password strength ── */
+.pa-strength-bar   { display: flex; gap: 4px; margin-top: 6px; }
+.pa-strength-seg   { height: 3px; flex: 1; border-radius: 3px; background: var(--border); transition: background 0.3s; }
+.pa-strength-seg.weak { background: #E24B4A; }
+.pa-strength-seg.fair { background: #EF9F27; }
+.pa-strength-seg.good { background: #1D9E75; }
+.pa-strength-lbl   { font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+/* ── Terms ── */
+.pa-terms      { font-size: 12.5px; color: var(--muted); line-height: 1.6; margin-bottom: 20px; }
+.pa-terms a    { color: var(--blue); cursor: pointer; text-decoration: none; }
+.pa-terms a:hover { text-decoration: underline; }
+
+/* ── Alert boxes ── */
+.pa-api-error {
+  background: var(--danger-bg); border: 1.5px solid #F09595;
+  border-radius: var(--rs); padding: 10px 14px;
+  color: #A32D2D; font-size: 13px; margin-bottom: 16px;
+}
+.pa-api-success {
+  background: #E1F5EE; border: 1.5px solid #9FE1CB;
+  border-radius: var(--rs); padding: 10px 14px;
+  color: #085041; font-size: 13px; margin-bottom: 16px;
+  display: flex; align-items: center; gap: 8px;
+}
+
+/* ── Submit button ── */
+.pa-submit-btn {
+  width: 100%; padding: 12px;
+  background: var(--blue); color: #fff;
+  border: none; border-radius: var(--rs);
+  font-family: var(--font-b); font-size: 14.5px; font-weight: 600;
+  cursor: pointer; transition: background 0.2s;
+  margin-bottom: 20px;
+}
+.pa-submit-btn:hover    { background: var(--blue-dark); }
+.pa-submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* ── Footer row ── */
+.pa-footer-row  { text-align: center; font-size: 13.5px; color: var(--muted); }
+.pa-footer-link { color: var(--blue); font-weight: 600; cursor: pointer; }
+.pa-footer-link:hover { text-decoration: underline; }
+
+.pa-forgot-row  { text-align: right; margin-top: -8px; margin-bottom: 16px; }
+.pa-forgot-link { font-size: 12.5px; color: var(--blue); font-weight: 600; cursor: pointer; }
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .pa-left              { display: none; }
+  .patient-auth-wrap    { max-width: 420px; }
+  .pa-right             { padding: 32px 24px; }
+}

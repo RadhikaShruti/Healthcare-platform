@@ -1,0 +1,27 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --blue-light:  #E9F1FA;
+  --blue-main:   #00ABE4;
+  --blue-dark:   #0087B8;
+  --white:       #FFFFFF;
+  --text-dark:   #0D1B2A;
+  --text-mid:    #4A6080;
+  --text-muted:  #8FA3BE;
+  --border:      #D0E2F3;
+  --radius:      12px;
+  --radius-sm:   8px;
+  --font-head:   'Sora', sans-serif;
+  --font-body:   'Plus Jakarta Sans', sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font-body);
+  background: var(--blue-light);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+certificate
+clinic_images
+logo
+
+
+
